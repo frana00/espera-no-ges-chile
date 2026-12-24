@@ -1,5 +1,7 @@
 # Listas de espera no GES en Chile
 
+[![Calidad de datos](https://github.com/frana00/espera-no-ges-chile/actions/workflows/calidad.yml/badge.svg?branch=main)](https://github.com/frana00/espera-no-ges-chile/actions/workflows/calidad.yml) · [Arquitectura y diccionario](docs/guia.md) · [Pruebas](tests/)
+
 **¿Cómo cambió la espera quirúrgica mientras crecía la lista?** Entre junio de 2025 y junio de 2026, las solicitudes quirúrgicas pendientes aumentaron un **15,3 %**. La mediana nacional bajó de 297 a 277 días, pero llegó a 251 en diciembre. Con solo los extremos del año se pierde el repunte de 26 días del último semestre.
 
 **[Abrir el panel interactivo](https://frana00.github.io/espera-no-ges-chile/)** · [Python](generar.py) · [SQL](analisis.sql) · [Serie trimestral](espera.csv) · [Comparación anual](anual.csv)
