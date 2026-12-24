@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-CL">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chile · Listas de espera no GES | Junio 2025 – junio 2026</title>
+<link rel="stylesheet" href="estilo.css">
+<main>
+<header><strong><i></i> CHILE &nbsp; / &nbsp; SALUD PÚBLICA</strong><a href="#fuentes">Fuentes y método ↓</a></header>
+<h1>Listas de espera <em>no GES</em></h1>
+<div class="controles">
+<div role="group" aria-label="Prestación" class="tabs"><button id="IQ" aria-pressed="true">Cirugías</button><button id="CNE" aria-pressed="false">Consultas de especialidad</button></div>
+<label>Servicio de Salud <select id="servicio"></select></label></div>
+<section id="panel" aria-live="polite">
+<div class="info"><h2 id="nombre"></h2><span>Jun 2025 — Jun 2026</span></div>
+<div id="graficos"></div>
+<p id="lectura"></p>
+</section>
+<div class="info"><h2>Los 29 Servicios de Salud</h2><a href="anual.csv" download>Descargar ambas prestaciones ↓ CSV</a></div>
+<p>Valores a junio de 2026 y cambios frente a junio de 2025. Selecciona un servicio para ver su evolución.</p>
+<div class="filtros">
+<label>Mostrar <select id="grupo"><option value="todos">Todos los servicios</option><option value="suben">Más registros y mayor mediana</option><option value="mixto">Más registros y menor mediana</option><option value="bajan">Menos registros y menor mediana</option><option value="inverso">Menos registros y mayor mediana</option></select></label>
+<label>Ordenar por <select id="orden"><option value="dif">Mayor aumento en días</option><option value="dias">Mayor mediana</option><option value="registros">Más registros</option><option value="porcentaje">Mayor variación porcentual</option></select></label>
+<b id="cantidad" aria-live="polite"></b></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Comparación de servicios">
+<table><thead><tr><th>Servicio</th><th>Pendientes</th><th>Cambio (%)</th><th>Mediana (días)</th><th>Cambio (días)</th></tr></thead><tbody></tbody></table></div>
+<footer id="fuentes"><h2>Cómo leer los datos</h2>
+<p>Cada registro corresponde a una solicitud pendiente al cierre del trimestre. Una persona puede tener varias. La mediana divide las solicitudes según los días que llevan esperando. No predice cuándo se atenderá una nueva solicitud.</p>
+<p>Las consultas incluyen consultas nuevas de especialidad. Las cirugías corresponden a intervenciones quirúrgicas. La mediana de Chile proviene del informe nacional. Los servicios son redes asistenciales y sus límites pueden diferir de los regionales. M. significa Metropolitano.</p>
+<p>Fuente · MINSAL, SIGTE, informes Glosa 06, tablas 12 y 18. Análisis independiente de datos agregados.</p>
+<nav id="informes"></nav><br><a href="espera.csv" download>Descargar los cinco cortes (CSV)</a></footer>
+</main>
+<script src="datos.js"></script><script src="panel.js"></script>
+</html>
