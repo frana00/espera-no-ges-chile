@@ -9,7 +9,8 @@ i{display:inline-block;background:var(--verde);width:15px;height:15px;vertical-a
 a,button{color:var(--verde);text-underline-offset:4px;font-weight:600}
 h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.07;letter-spacing:-.04em;margin:0}
 h1{font-size:clamp(42px,6vw,74px);margin:32px 0}
-em{color:var(--verde)}h2{font-size:32px}
+h1 span{white-space:nowrap}
+h2{font-size:32px}
 button,select{font:inherit;font-size:14px;border:1px solid var(--linea);padding:10px 14px;border-radius:6px;background:white;cursor:pointer;color:inherit;max-width:100%}
 button:hover,select:hover{background:#e3efeb}
 .tabs{display:flex}
