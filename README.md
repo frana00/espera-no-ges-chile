@@ -2,25 +2,40 @@
 
 [![Calidad de datos](https://github.com/frana00/espera-no-ges-chile/actions/workflows/calidad.yml/badge.svg?branch=main)](https://github.com/frana00/espera-no-ges-chile/actions/workflows/calidad.yml) · [Arquitectura y diccionario](docs/guia.md) · [Pruebas](tests/)
 
-**¿Cómo cambió la espera quirúrgica mientras crecía la lista?** Entre junio de 2025 y junio de 2026, las solicitudes quirúrgicas pendientes aumentaron un **15,3 %**. La mediana nacional bajó de 297 a 277 días, pero llegó a 251 en diciembre. Con solo los extremos del año se pierde el repunte de 26 días del último semestre.
+**Si baja la mediana de espera, ¿la lista de cirugías va mejor?**
+
+No basta con ese dato. Entre junio de 2025 y junio de 2026, la mediana nacional bajó de 297 a 277 días, pero las solicitudes quirúrgicas pendientes aumentaron un **15,3 %**.
 
 **[Abrir el panel interactivo](https://frana00.github.io/espera-no-ges-chile/)** · [Python](generar.py) · [SQL](analisis.sql) · [Serie trimestral](espera.csv) · [Comparación anual](anual.csv)
 
 [![Panel de Chile. El volumen de cirugías pendientes aumenta en los cinco cortes y la mediana de espera alcanza su mínimo en diciembre de 2025.](panel.png)](https://frana00.github.io/espera-no-ges-chile/)
 
-## Qué cambia al mirar cada servicio
+## Las preguntas y lo que encontré
 
 | Prestación | Pendientes en junio 2025 | Pendientes en junio 2026 | Cambio anual | Mediana en días |
 |---|---:|---:|---:|---:|
 | Cirugías | 412.596 | 475.553 | +62.957 | 297 → 277 |
 | Consultas nuevas de especialidad | 2.699.409 | 2.513.508 | −185.901 | 264 → 237 |
 
-En 14 de los 29 Servicios de Salud aumentaron las solicitudes quirúrgicas pendientes y bajó la mediana. En **9 servicios aumentaron ambas medidas**. Para investigar esos nueve casos, elige *Cirugías → Mostrar → Más registros y mayor mediana* en el panel.
+### ¿La mejora fue constante?
 
-- **Coquimbo** tuvo el mayor incremento en la mediana quirúrgica, de 280 a 340 días. Al cierre quedó 63 días por encima del país.
-- **Los Ríos** pasó de 7.949 a 17.418 registros quirúrgicos (+119,1 %). La mediana bajó hasta 189 días en diciembre y luego llegó a 279 en junio. Mirar solo los dos días de diferencia frente a Chile ocultaría el cambio local.
+No. La mediana quirúrgica llegó a 251 días en diciembre de 2025 y volvió a subir 26 días en el último semestre. Con solo los extremos del año se pierde ese repunte.
 
-Para entender el aumento en Los Ríos, revisaría primero las entradas y salidas por especialidad y posibles cambios de registro. Estos cortes muestran lo que quedaba pendiente. Por sí solos no permiten atribuir el cambio a demanda, capacidad o depuración administrativa.
+### ¿En qué servicios empeoraron las dos medidas?
+
+En **9 de los 29 Servicios de Salud** aumentaron las solicitudes quirúrgicas pendientes y la mediana. En otros 14 aumentaron las solicitudes y bajó la mediana. Para ver los nueve casos, elige *Cirugías → Mostrar → Más registros y mayor mediana* en el panel.
+
+**Coquimbo** tuvo el mayor incremento en la mediana quirúrgica, de 280 a 340 días. Al cierre quedó 63 días por encima del país.
+
+### ¿Qué servicio investigaría primero?
+
+**Los Ríos** pasó de 7.949 a 17.418 registros quirúrgicos (+119,1 %). La mediana bajó hasta 189 días en diciembre y luego llegó a 279 en junio. Mirar solo los dos días de diferencia frente a Chile ocultaría el cambio local.
+
+## Mi conclusión
+
+Miraría siempre las dos medidas juntas, cuántas solicitudes quedan y cuánto llevan esperando. Empezaría por los nueve servicios donde ambas aumentaron. En Los Ríos revisaría las entradas y salidas por especialidad y posibles cambios de registro.
+
+**Lo que no puedo afirmar.** Estos cortes muestran lo que quedaba pendiente. Por sí solos no permiten atribuir el cambio a demanda, capacidad o depuración administrativa.
 
 ## Reproducir el análisis
 
